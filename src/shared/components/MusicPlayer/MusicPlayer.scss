@@ -1,0 +1,28 @@
+.music-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 12px;
+  line-height: 1;
+}
+
+.music-toggle .music-icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
+}
+
+.music-toggle.is-playing .music-icon {
+  animation: music-bob 1.2s ease-in-out infinite;
+}
+
+@keyframes music-bob {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.12);
+  }
+}

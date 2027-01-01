@@ -1,0 +1,42 @@
+.invitation-shell {
+  --invitation-max-width: 600px;
+  --invitation-shell-bg: #e5dccf;
+  --invitation-frame-bg: transparent;
+
+  min-height: 100svh;
+  width: 100%;
+  background: var(--invitation-shell-bg);
+}
+
+.invitation-frame {
+  max-width: var(--invitation-max-width);
+  margin: 0 auto;
+  min-height: 100svh;
+  position: relative;
+  overflow-x: hidden;
+  background: var(--invitation-frame-bg);
+  box-shadow:
+    0 0 0 1px rgba(23, 43, 35, 0.06),
+    0 0 48px rgba(23, 43, 35, 0.08);
+}
+
+/* Fixed overlays (curtain, exit link) stay within the centered column */
+.invitation-frame .curtain-layer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100%, var(--invitation-max-width));
+  z-index: 9999;
+  pointer-events: auto;
+}
+
+.invitation-frame .curtain-layer.hide {
+  pointer-events: none;
+}
+
+.live-invitation .template-exit-link,
+.template-route .template-exit-link {
+  left: max(12px, calc(50% - var(--invitation-max-width, 678px) / 2 + 12px));
+}

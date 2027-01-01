@@ -1,0 +1,261 @@
+.mw-template-01 .section {
+  padding: 100px 22px;
+  text-align: center;
+}
+
+.mw-template-01 .intro {
+  max-width: 780px;
+  margin: auto;
+}
+
+.mw-template-01 .gold {
+  color: #a8874d;
+}
+
+.mw-template-01 .section h2 {
+  font: 500 clamp(38px, 6vw, 56px) / 1.05 "Cormorant Garamond", serif;
+  margin: 12px 0 25px;
+  color: var(--green);
+}
+
+.mw-template-01 .body-copy {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #686b61;
+  font: 18px/1.8 "Cormorant Garamond", serif;
+}
+
+.mw-template-01 .bismillah {
+  font: 26px Amiri, serif;
+  color: #8e754b;
+  margin: 38px 0 8px;
+}
+
+.mw-template-01 .verse-note {
+  font-size: 11px;
+  color: #89877d;
+}
+
+.mw-template-01 .couple {
+  background: #f0eadf;
+}
+
+.mw-template-01 .couple-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 32px;
+  align-items: center;
+  max-width: 850px;
+  margin: 50px auto 30px;
+}
+
+.mw-template-01 .person-card h3,
+.mw-template-01 .event-card h3,
+.mw-template-01 .venue-card h3 {
+  font: 500 38px "Cormorant Garamond", serif;
+  color: var(--green);
+  margin: 8px 0;
+}
+
+.mw-template-01 .portrait {
+  height: 350px;
+  max-width: 280px;
+  margin: auto;
+  position: relative;
+  background: linear-gradient(145deg, #d9c8a6, #f5efe3);
+  overflow: hidden;
+  border: 7px solid #fff;
+  box-shadow: 0 12px 35px #3a2d1715;
+}
+
+.mw-template-01 .portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mw-template-01 .photo-placeholder {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #d9c8a6, #f5efe3);
+}
+
+.mw-template-01 .photo-caption {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #806e4b;
+  padding: 8px;
+}
+
+.mw-template-01 .person-role,
+.mw-template-01 .event-type {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a8874d;
+  margin: 20px 0 0;
+}
+
+.mw-template-01 .family-line {
+  font: 16px "Cormorant Garamond", serif;
+  color: #777;
+}
+
+.mw-template-01 .family-uncle {
+  margin-top: 10px;
+  font-style: italic;
+  color: #8a7350;
+}
+
+.mw-template-01 .ampersand {
+  font: 48px "Cormorant Garamond", serif;
+  color: var(--gold);
+}
+
+.mw-template-01 .couple-photo {
+  max-width: 650px;
+  height: 300px;
+  margin: 55px auto 0;
+  border: 8px solid #fff;
+  box-shadow: 0 10px 30px #3a2d1715;
+  background: #e1d6c2;
+  position: relative;
+}
+
+.mw-template-01 .couple-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mw-template-01 .countdown-section {
+  background: var(--green);
+  color: #fff;
+}
+
+.mw-template-01 .countdown-section h2 {
+  color: #f5ead5;
+}
+
+.mw-template-01 .countdown {
+  display: flex;
+  justify-content: center;
+  gap: clamp(12px, 4vw, 45px);
+  margin: 42px auto 25px;
+}
+
+.mw-template-01 .countdown div {
+  min-width: 75px;
+}
+
+.mw-template-01 .countdown strong {
+  display: block;
+  font: 500 clamp(36px, 7vw, 58px) "Cormorant Garamond", serif;
+  color: var(--gold);
+}
+
+.mw-template-01 .countdown span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #d9d0bd;
+}
+
+.mw-template-01 .countdown-note {
+  font: 17px "Cormorant Garamond", serif;
+  color: #d8cfbd;
+}
+
+.mw-template-01 .events {
+  max-width: 900px;
+  margin: auto;
+}
+
+.mw-template-01 .event-list {
+  margin-top: 40px;
+  text-align: left;
+}
+
+.mw-template-01 .event-card {
+  display: grid;
+  grid-template-columns: 65px 1fr 40px;
+  align-items: center;
+  padding: 30px 10px;
+  border-top: 1px solid #d9cfbd;
+}
+
+.mw-template-01 .event-card:last-child {
+  border-bottom: 1px solid #d9cfbd;
+}
+
+.mw-template-01 .event-number {
+  font: 30px "Cormorant Garamond", serif;
+  color: #b99a63;
+}
+
+.mw-template-01 .event-card p:not(.event-type) {
+  font-size: 13px;
+  color: #777;
+  margin: 6px 0;
+}
+
+.mw-template-01 .event-flower {
+  font-size: 27px;
+  color: var(--gold);
+}
+
+.mw-template-01 .venue {
+  background: #f0eadf;
+}
+
+.mw-template-01 .venue-card {
+  max-width: 540px;
+  margin: 40px auto 0;
+  padding: 42px 25px;
+  border: 1px solid #cbb88f;
+  background: #f8f4eb;
+}
+
+.mw-template-01 .venue-icon {
+  font-size: 30px;
+  color: #a8874d;
+}
+
+.mw-template-01 .venue-card h3 {
+  font-size: 34px;
+}
+
+.mw-template-01 .venue-card p {
+  font: 16px/1.6 "Cormorant Garamond", serif;
+  color: #777;
+}
+
+.mw-template-01 .outline-link {
+  display: inline-block;
+  color: #826b42;
+  text-decoration: none;
+  border-bottom: 1px solid #b99a63;
+  padding: 10px 2px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 10px;
+}
+
+.mw-template-01 footer {
+  background: #14251e;
+  color: #e8ddc8;
+  text-align: center;
+  padding: 55px 20px 45px;
+}
+
+.mw-template-01 footer p:not(.arabic) {
+  font: 18px "Cormorant Garamond", serif;
+}
+
+.mw-template-01 footer small {
+  font-size: 10px;
+  color: #c4b99f;
+}
+
+.mw-template-01 .footer-star {
+  color: var(--gold);
+  font-size: 25px;
+}

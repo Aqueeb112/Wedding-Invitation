@@ -1,0 +1,37 @@
+/**
+ * Global font tokens — import via global.scss.
+ * Add families in index.html (Google Fonts) or @font-face here.
+ */
+:root {
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-arabic: "Amiri", "Traditional Arabic", serif;
+  --font-script: "Great Vibes", "Brush Script MT", cursive;
+  --font-ui: var(--font-sans);
+  --font-heading: var(--font-display);
+  --font-body: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}

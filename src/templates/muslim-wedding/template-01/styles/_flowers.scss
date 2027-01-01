@@ -1,0 +1,57 @@
+.mw-template-01 .flower-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  overflow: hidden;
+}
+
+.mw-template-01 .petal {
+  position: absolute;
+  color: #c9959a;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.35);
+  animation: petal-drift var(--dur, 12s) linear forwards;
+  will-change: transform, opacity;
+}
+
+.mw-template-01 .petal-left {
+  left: -5%;
+  animation-name: petal-from-left;
+}
+
+.mw-template-01 .petal-right {
+  right: -5%;
+  animation-name: petal-from-right;
+}
+
+@keyframes petal-from-left {
+  0% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(calc(105vw + var(--drift, 15vw))) translateY(-12vh) rotate(var(--spin, 360deg));
+    opacity: 0;
+  }
+}
+
+@keyframes petal-from-right {
+  0% {
+    transform: translateX(0) translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(calc(-105vw - var(--drift, 15vw))) translateY(10vh) rotate(var(--spin, -360deg));
+    opacity: 0;
+  }
+}

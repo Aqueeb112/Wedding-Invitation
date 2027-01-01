@@ -1,0 +1,134 @@
+.curtain-layer.hide {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* —— Golden seal (template-03) —— */
+.curtain-golden {
+  background: #5c6b52;
+  overflow: hidden;
+  cursor: default;
+  transition: opacity 1s ease;
+}
+
+.curtain-golden__video,
+.curtain-golden__poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.curtain-golden__poster {
+  z-index: 0;
+}
+
+.curtain-golden__video {
+  z-index: 0;
+}
+
+.curtain-golden__panels {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+}
+
+.curtain-golden__panel {
+  flex: 1;
+  background: linear-gradient(180deg, rgba(88, 105, 78, 0.94), rgba(62, 76, 55, 0.98));
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.25);
+  transition: transform 1.1s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.curtain-golden__panel--left {
+  border-right: 2px solid rgba(198, 166, 107, 0.45);
+  transform-origin: left;
+}
+
+.curtain-golden__panel--right {
+  border-left: 2px solid rgba(198, 166, 107, 0.45);
+  transform-origin: right;
+}
+
+.curtain-golden--open .curtain-golden__panel--left {
+  transform: translateX(-102%);
+}
+
+.curtain-golden--open .curtain-golden__panel--right {
+  transform: translateX(102%);
+}
+
+.curtain-golden__seal {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  transform: translate(-50%, -50%);
+  border: 2px solid var(--gold, #c6a66b);
+  background: rgba(248, 244, 235, 0.95);
+  border-radius: 50% / 42%;
+  padding: 28px 36px;
+  max-width: min(280px, 72vw);
+  cursor: pointer;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.curtain-golden__seal-inner {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #4a4030;
+}
+
+.curtain-golden__skip {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  z-index: 4;
+  transform: translateX(-50%);
+  border: 1px solid rgba(248, 244, 235, 0.6);
+  background: rgba(255, 255, 255, 0.2);
+  color: #f8f4eb;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+}
+
+/* —— Video curtain —— */
+.curtain-video {
+  background: #000;
+  cursor: pointer;
+  transition: opacity 1s ease;
+}
+
+.curtain-video__media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.curtain-video__label {
+  position: absolute;
+  bottom: 32px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Template-01 curtain styles when used via shared layer */
+.mw-template-01 .mw-t01-curtain.curtain-intro {
+  position: fixed;
+  inset: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100%, 678px);
+}

@@ -1,0 +1,25 @@
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition:
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.event-card.reveal,
+.person-card.reveal {
+  transition-delay: 0.08s;
+}
+
+.person-card:nth-child(1).reveal {
+  transition-delay: 0.05s;
+}
+
+.person-card:nth-child(3).reveal {
+  transition-delay: 0.18s;
+}

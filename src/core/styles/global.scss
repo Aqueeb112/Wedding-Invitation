@@ -1,0 +1,20 @@
+@use "reset";
+@use "fonts";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.template-loading {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  font-family: "DM Sans", sans-serif;
+  background: #f8f4eb;
+  color: #28352e;
+}

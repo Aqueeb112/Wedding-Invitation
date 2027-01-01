@@ -1,0 +1,68 @@
+@media (max-width: 650px) {
+  .mw-template-01 .section {
+    padding: 75px 20px;
+  }
+
+  .mw-template-01 .hero-frame {
+    padding: 35px 8px;
+  }
+
+  .mw-template-01 .eyebrow {
+    letter-spacing: 2px;
+    font-size: 9px;
+    font-weight: 800;
+  }
+
+  .mw-template-01 .invite-line {
+    font-size: 18px;
+  }
+
+  .mw-template-01 .couple-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .mw-template-01 .portrait {
+    height: 330px;
+    width: 245px;
+  }
+
+  .mw-template-01 .ampersand {
+    font-size: 36px;
+  }
+
+  .mw-template-01 .couple-photo {
+    height: 220px;
+    margin-top: 35px;
+  }
+
+  .mw-template-01 .countdown {
+    gap: 10px;
+  }
+
+  .mw-template-01 .countdown div {
+    min-width: 60px;
+  }
+
+  .mw-template-01 .countdown span {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .mw-template-01 .event-card {
+    grid-template-columns: 42px 1fr 25px;
+    padding: 25px 0;
+  }
+
+  .mw-template-01 .event-card h3 {
+    font-size: 31px;
+  }
+
+  .mw-template-01 .topbar {
+    padding: 0 22px;
+  }
+
+  .mw-template-01 .hero-date {
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,516 @@
+.mw-template-03 {
+  --green: #172b23;
+  --gold: #c6a66b;
+  --cream: #f8f4eb;
+  --ink: #28352e;
+  --muted: #686b61;
+
+  position: relative;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+}
+
+.mw-template-03 .hero {
+    min-height: 70svh;
+    padding: 0 ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #f8f1e4;
+    text-align: center;
+    position: relative;
+  }
+  
+  .mw-template-03 .hero-video {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    z-index: 1;
+    top: 0;
+
+  }
+  
+  .mw-template-03 .hero::after {
+    content: "";
+    position: absolute;
+    inset: 30px;
+    border-color: rgba(198, 166, 107, 0.16);
+    pointer-events: none;
+  }
+  
+  .mw-template-03 .hero-frame {
+    width: min(760px, 100%);
+    padding: 45px 20px 38px;
+    position: relative;
+    z-index: 2;
+    color: #a8842f;
+    top: 30px;
+  }
+  
+  
+  .mw-template-03 .eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .mw-template-03 .hero .eyebrow {
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: none;
+    color: #d7bd8a;
+    letter-spacing: 3px;
+  }
+  
+  .mw-template-03 .arabic {
+    font-family: Amiri, serif;
+    font-size:  29px;
+    margin: 14px 0;
+  }
+  
+  .mw-template-03 footer .arabic {
+    margin: 8px;
+  }
+  
+  .mw-template-03 .hero-rule {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 22px 0;
+  }
+  
+  .mw-template-03 .hero-rule span {
+    height: 1px;
+    width: 55px;
+    opacity: 0.6;
+  }
+  
+  .mw-template-03 .invite-line {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+    margin: 6px 0;
+  }
+  
+  .mw-template-03 .hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    font-size: clamp(52px, 9vw, 88px);
+    line-height: 0.95;
+    margin: 25px 0;
+  }
+  
+  .mw-template-03 .hero h1 span {
+    display: block;
+  }
+  
+  .mw-template-03 .hero h1 i {
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--gold);
+    display: block;
+    margin: 10px;
+  }
+  
+  .mw-template-03 .hero-date {
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-top: 27px;
+  }
+  
+  .mw-template-03 .open-invite {
+    margin-top: 26px;
+    border: 0;
+    padding: 14px 25px;
+    border-radius: 2px;
+    letter-spacing: 1px;
+    font: 500 11px "DM Sans", sans-serif;
+    cursor: pointer;
+  }
+  
+  .mw-template-03 .open-invite span {
+    margin-left: 12px;
+  }
+  
+  .mw-template-03 .scroll-hint {
+    position: absolute;
+    bottom: 30px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    z-index: 2;
+    color: #a8842f;
+  }
+  
+  html:not(.reduce-motion) .mw-template-03 .hero-frame.is-visible {
+    animation: hero-shimmer 0.6s ease;
+  }
+  
+  @keyframes hero-shimmer {
+    from {
+      filter: brightness(0.92);
+    }
+  
+    to {
+      filter: brightness(1);
+    }
+  }
+
+
+
+  .mw-template-03 .section {
+    padding: 100px 22px;
+    text-align: center;
+  }
+
+  .mw-template-03 .gold {
+    color: #a8874d;
+  }
+
+  .mw-template-03 .section h2 {
+    font: 500 clamp(38px, 6vw, 56px) / 1.05 "Cormorant Garamond", serif;
+    margin: 12px 0 25px;
+    color: var(--green);
+  }
+
+  .mw-template-03 .couple {
+    position: relative;
+    top: 10rem;
+    z-index: 1;
+    box-shadow: 0 -12px 40px rgba(23, 43, 35, 0.08);
+  }
+  .mw-template-03 .couple:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../../template-03/assets/bg1.webp") center/138% 99% no-repeat;
+    z-index: -1;
+
+  }
+
+  .mw-template-03 .couple-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 32px;
+    align-items: center;
+    max-width: 850px;
+    margin: 50px auto 30px;
+  }
+
+  .mw-template-03 .person-card {
+    padding: 8px 12px;
+  }
+
+  .mw-template-03 .person-card h3 {
+    font: 500 clamp(2rem, 5vw, 2.375rem) "Cormorant Garamond", serif;
+    color: var(--green);
+    margin: 8px 0 12px;
+  }
+
+  .mw-template-03 .person-role,
+  .mw-template-03 .event-type {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a8874d;
+    margin: 0 0 4px;
+  }
+
+  .mw-template-03 .family-line {
+    font: 16px / 1.6 "Cormorant Garamond", serif;
+    color: var(--muted);
+    margin: 0;
+    max-width: 22rem;
+    margin-inline: auto;
+  }
+
+  .mw-template-03 .family-uncle {
+    margin-top: 10px;
+    font-style: italic;
+    color: #8a7350;
+  }
+
+  .mw-template-03 .ampersand {
+    font: 48px "Cormorant Garamond", serif;
+    color: var(--gold);
+    line-height: 1;
+    padding: 0 4px;
+  }
+
+  .mw-template-03 .couple-photo {
+    max-width: 650px;
+    height: 300px;
+    margin: 55px auto 0;
+    border: 8px solid #fff;
+    box-shadow: 0 10px 30px #3a2d1715;
+    background: #e1d6c2;
+    position: relative;
+  }
+
+  .mw-template-03 .couple-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .mw-template-03 .music-player {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 20;
+  }
+
+  .mw-template-03 .topbar {
+    height: 68px;
+    padding: 0 6vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(23, 43, 35, 0.85);
+    color: var(--gold);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+  }
+
+  .mw-template-03 .brand {
+    font-family: Amiri, serif;
+    color: var(--gold);
+    font-size: clamp(16px, 4vw, 22px);
+    text-decoration: none;
+    max-width: 70%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mw-template-03 .music-toggle {
+    background: #5a0f1c;
+    color: #f4e6c8;
+    border-radius: 50%;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    height: 46px;
+    width: 46px;
+  }
+
+  .mw-template-03 .music-toggle.is-playing .music-icon {
+    animation: mw-t03-music-bob 1.2s ease-in-out infinite;
+  }
+
+  @keyframes mw-t03-music-bob {
+    0%,
+    100% {
+      transform: scale(1);
+    }
+
+    50% {
+      transform: scale(1.12);
+    }
+  }
+
+  .mw-template-03 .countdown-section {
+    margin-top: 10rem;
+    background: #faf5ec;
+    color: #fff;
+  }
+
+  .mw-template-03 .countdown-section h2 {
+    color: var(--gold);
+  }
+
+  .mw-template-03 .countdown {
+    display: flex;
+    justify-content: center;
+    gap: clamp(12px, 4vw, 45px);
+    margin: 42px auto 25px;
+  }
+
+  .mw-template-03 .countdown div {
+    min-width: 75px;
+  }
+
+  .mw-template-03 .countdown strong {
+    display: block;
+    font: 500 clamp(36px, 7vw, 58px) "Cormorant Garamond", serif;
+    color: var(--gold);
+    font-weight: bold;
+  }
+
+  .mw-template-03 .countdown span {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #5b4a2c;
+  }
+
+  .mw-template-03 .countdown-note {
+    font: 17px "Cormorant Garamond", serif;
+    color: var(--gold);
+  }
+
+  .mw-template-03 .events {
+    max-width: 900px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .mw-template-03 .events:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: url(/src/templates/muslim-wedding/template-03/assets/bg1.webp) center / 138% 99% no-repeat;
+    z-index: -1;
+  }
+
+
+  .mw-template-03 .event-list {
+    margin-top: 40px;
+    text-align: left;
+  }
+
+  .mw-template-03 .event-card {
+    display: grid;
+    grid-template-columns: 65px 1fr 40px;
+    align-items: center;
+    padding: 30px 10px;
+    border-top: 1px solid #d9cfbd;
+  }
+
+  .mw-template-03 .event-card:last-child {
+    border-bottom: 1px solid #d9cfbd;
+  }
+
+  .mw-template-03 .event-number {
+    font: 30px "Cormorant Garamond", serif;
+    color: #b99a63;
+  }
+
+  .mw-template-03 .event-card p:not(.event-type) {
+    font-size: 13px;
+    color: #777;
+    margin: 6px 0;
+  }
+
+  .mw-template-03 .event-flower {
+    font-size: 27px;
+    color: var(--gold);
+  }
+
+  .mw-template-03 .venue {
+    background: #faf5ec;
+  }
+
+  .mw-template-03 .venue-card {
+    max-width: 540px;
+    margin: 40px auto 0;
+    padding: 42px 25px;
+    border: 1px solid #cbb88f;
+    background: #f8f4eb;
+  }
+
+  .mw-template-03 .venue-card h3,
+  .mw-template-03 .event-card h3 {
+    font: 500 34px "Cormorant Garamond", serif;
+    color: var(--green);
+  }
+
+  .mw-template-03 .venue-icon {
+    font-size: 30px;
+    color: #a8874d;
+  }
+
+  .mw-template-03 .venue-card p {
+    font: 16px/1.6 "Cormorant Garamond", serif;
+    color: #777;
+  }
+
+  .mw-template-03 .outline-link {
+    display: inline-block;
+    color: #826b42;
+    text-decoration: none;
+    border-bottom: 1px solid #b99a63;
+    padding: 10px 2px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 10px;
+  }
+
+  .mw-template-03 footer {
+    position: relative;
+    z-index: 1;
+    color: var(--gold);
+    text-align: center;
+    padding: 25px 69px 160px;
+    margin-bottom: 135px;
+  }
+
+
+  .mw-template-03 footer::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: url(/src/templates/muslim-wedding/template-03/assets/bg1.webp) center / 138% 99% no-repeat;
+    z-index: -1;
+  }
+
+  .mw-template-03 footer p:not(.arabic) {
+    font: 18px "Cormorant Garamond", serif;
+  }
+
+  .mw-template-03 footer small {
+    font-size: 10px;
+    color: #c4b99f;
+  }
+
+  .mw-template-03 .footer-star {
+    color: var(--gold);
+    font-size: 25px;
+  }
+  .mw-template-03 .left-corner {
+    left: 0;
+    position: absolute;
+    width: 150px;
+    bottom: 13px;
+    transform: scale(-1, -1);
+  }
+  .mw-template-03 .right-corner {
+    right: 0;
+    position: absolute;
+    width: 170px;
+    top: 13px;
+    transform: scaleX(-1);
+  }
+
+.mw-template-03.intro-active .main--hidden-during-intro,
+.mw-template-03.intro-active .music-player,
+.mw-template-03.intro-active footer {
+  visibility: hidden;
+}
+
+.mw-template-03 .hero-video {
+  opacity: 1;
+}
+

@@ -1,0 +1,12 @@
+@media (prefers-reduced-motion: reduce) {
+  .petal,
+  .curtain-gif,
+  .curtain-glow,
+  .curtain-tap,
+  .reveal {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
